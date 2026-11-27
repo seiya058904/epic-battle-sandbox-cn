@@ -4,9 +4,25 @@ on:
   push:
     branches: [main]
     paths-ignore:
+      - 'README.md'
+      - 'README_LOCAL.md'
+      - 'AGENTS.md'
+      - 'AUDIT.md'
+      - 'CHANGELOG.md'
+      - 'DESIGN.md'
+      - 'PRODUCT.md'
+      - 'NOTICE.md'
       - '**/readme-*'
   pull_request:
     paths-ignore:
+      - 'README.md'
+      - 'README_LOCAL.md'
+      - 'AGENTS.md'
+      - 'AUDIT.md'
+      - 'CHANGELOG.md'
+      - 'DESIGN.md'
+      - 'PRODUCT.md'
+      - 'NOTICE.md'
       - '**/readme-*'
   workflow_dispatch:
 
